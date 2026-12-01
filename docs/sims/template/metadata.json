@@ -37,10 +37,10 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of name in 120 chars or less",
-    "Apply name in 120 chars or less to solve problems",
-    "Visualize and interpret name in 120 chars or less relationships",
-    "Test understanding of name in 120 chars or less through interactive exercises"
+    "Identify the standard regions of a p5.js MicroSim canvas: the aliceblue drawing region and the control region below it",
+    "Explain how canvas width is computed from the drawing height, control height, and the 1.91 Open Graph aspect ratio",
+    "Modify a generation prompt to change the circle's fill color, border, radius, and position on the canvas",
+    "Design a new MicroSim by copying the template files and replacing the sketch, iframe snippet, and lesson plan content"
   ],
   "pedagogical": {
     "pattern": "guided-discovery",
