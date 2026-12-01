@@ -1,3 +1,9 @@
+---
+title: Intelligent Book Template
+description: An intelligent book template for creating interactive intelligent textbooks with MkDocs and Material for MkDocs.
+image: img/cover.jpg
+---
+
 # Intelligent Book Template
 
 ![](./img/cover.jpg)
