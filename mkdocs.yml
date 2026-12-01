@@ -6,6 +6,13 @@ site_url: 'https://dmccreary.github.io/intelligent-book-template/'
 repo_url: 'https://github.com/dmccreary/intelligent-book-template'
 edit_uri: 'blob/main/docs'
 
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. Zensical never loads `hooks:` entries, and the hook stays
+# silent on `mkdocs build`, so `mkdocs build --strict` is unaffected. Remove
+# this once MkDocs is retired for this project.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
 nav:
   - Home: index.md
   - About This Site: about.md
@@ -25,9 +32,7 @@ nav:
   - GenAI Prompts:
     - List of Prompts: prompts/index.md
     - Course Description: prompts/01-course-description.md
-    - Enumerated Concepts: prompts/02-enumerated-concepts.md
-    - Dependency Graph: prompts/03-dependency-graph.md
-    - Taxonomy Prompt: prompts/04-taxonomy.md
+    - Concept Enumeration: prompts/02-concept-enumeration.md
   - Customization Checklist: checklist.md
   - FAQ: faq.md
   - Glossary: glossary.md
@@ -41,6 +46,9 @@ nav:
 
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
   extra_css:
     - styles/custom.css
   logo: img/logo.png
