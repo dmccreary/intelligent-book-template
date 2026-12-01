@@ -1,7 +1,7 @@
 ---
 title: MicroSim Name in 120 chars or less
 description: A test to see if a local image will be used to generate a social media card.
-image: intelligent-book-template/sims/SIM_NAME/SIM_NAME.png
+image: sims/SIM_NAME/SIM_NAME.png
 hide:
   - toc           # Hide the table of contents on the right
 ---
